@@ -14,3 +14,5 @@ Project description: Our Project - Python based software which will allow us to 
 This project is built very modular so that different projects can be created using the same code base. By providing excel file with different genre of questions we can use the application to generate questionaire for different suite altogether and not just limited to DMV.
 However, the excel file in current implementation needs to conform to this format:-
 <img src ="https://github.com/Ayyanchira/DMV_NC/blob/master/Excel.png">
+
+You can also create multiple sheets and refer sheet name in the code to load data from particular sheet.
